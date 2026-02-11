@@ -1,0 +1,30 @@
+# 3-4. My Guest List
+
+# Original guest list
+guests = ["Albert Einstein", "Rosa Parks", "Leonardo da Vinci"]
+
+# Print invitation messages
+for guest in guests:
+    print(f"Dear {guest}, I would be honored to have you join me for dinner.")
+
+# ---------------------------------------------------
+# Revision to Guest List
+# ---------------------------------------------------
+
+print("\nGood news! I found a bigger dinner table, so I can invite more guests!\n")
+
+# Add one guest to the beginning
+guests.insert(0, "Martin Luther King Jr.")
+
+# Add one guest to the middle
+guests.insert(len(guests)//2, "Marie Curie")
+
+# Add one guest to the end
+guests.append("Nelson Mandela")
+
+# Sort the list alphabetically
+guests.sort()
+
+# Print new sorted invitation messages
+for guest in guests:
+    print(f"Dear {guest}, you are cordially invited to dinner at my home.")
